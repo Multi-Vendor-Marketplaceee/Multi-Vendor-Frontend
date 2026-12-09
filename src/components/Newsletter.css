@@ -1,0 +1,95 @@
+.newsletter-section {
+    padding: 65px 5%;
+    background-color: #fff3e8;
+    text-align: center;
+}
+
+.newsletter-content {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.newsletter-label {
+    color: #c8102e;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.newsletter-content h2 {
+    font-size: 30px;
+    color: #222;
+    margin-bottom: 12px;
+}
+
+.newsletter-content > p:not(.newsletter-label) {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Email form */
+.newsletter-form {
+    display: flex;
+    max-width: 500px;
+    margin: 0 auto 15px;
+    background-color: white;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.newsletter-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: none;
+    outline: none;
+    font-size: 13px;
+}
+
+.newsletter-form button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 22px;
+    background-color: #c8102e;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.newsletter-form button:hover {
+    background-color: #a50d25;
+}
+
+.newsletter-note {
+    font-size: 11px;
+    color: #999;
+}
+
+/* Mobile responsive */
+@media (max-width: 500px) {
+    .newsletter-section {
+        padding: 45px 5%;
+    }
+
+    .newsletter-content h2 {
+        font-size: 23px;
+    }
+
+    .newsletter-form button {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .newsletter-form input {
+        font-size: 12px;
+    }
+}

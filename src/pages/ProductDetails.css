@@ -1,0 +1,522 @@
+.product-details-page {
+    padding: 35px 6%;
+    min-height: 75vh;
+    background: #fafafa;
+}
+
+.product-back-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: none;
+    color: #555;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.product-back-btn:hover {
+    color: #b42318;
+}
+
+.product-details-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    max-width: 1150px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+}
+
+/* PRODUCT GALLERY */
+
+.product-gallery {
+    width: 100%;
+}
+
+.product-details-image {
+    width: 100%;
+    height: 480px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.product-details-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-image-thumbnails {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.product-thumbnail {
+    width: 75px;
+    height: 75px;
+    padding: 3px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: white;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.product-thumbnail.active {
+    border: 2px solid #b42318;
+}
+
+.product-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* PRODUCT INFORMATION */
+
+.product-details-info {
+    padding: 10px 0;
+}
+
+.product-details-category {
+    color: #888;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.product-details-info h1 {
+    font-size: 30px;
+    color: #222;
+    margin: 12px 0;
+}
+
+.product-details-rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+    color: #555;
+    font-size: 14px;
+}
+
+.product-details-price {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.product-details-price strong {
+    color: #b42318;
+    font-size: 27px;
+}
+
+.product-details-price del {
+    color: #999;
+    font-size: 16px;
+}
+
+.product-details-description {
+    color: #666;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* VARIANTS */
+
+.product-variant-group {
+    margin-bottom: 22px;
+}
+
+.product-variant-group h3 {
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.product-variant-group h3 span {
+    color: #777;
+    font-weight: 400;
+}
+
+.product-color-options,
+.product-size-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.color-option,
+.size-option {
+    padding: 10px 16px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: 0.2s;
+}
+
+.color-option:hover,
+.size-option:hover {
+    border-color: #b42318;
+}
+
+.color-option.active,
+.size-option.active {
+    background: #fff0f0;
+    border: 1px solid #b42318;
+    color: #b42318;
+}
+
+/* STOCK */
+
+.product-details-stock {
+    color: #16803c;
+    font-size: 13px;
+    margin: 20px 0;
+}
+
+.product-details-out-stock {
+    color: #c8102e;
+    font-size: 13px;
+    margin: 20px 0;
+}
+
+/* QUANTITY */
+
+.product-quantity {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.product-quantity h3 {
+    font-size: 15px;
+}
+
+.product-quantity div {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.product-quantity button {
+    padding: 8px 14px;
+    background: white;
+    border: none;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.product-quantity button:disabled {
+    color: #aaa;
+    cursor: not-allowed;
+}
+
+.product-quantity span {
+    padding: 0 12px;
+}
+
+/* ADD TO CART */
+
+.product-details-message {
+    color: #b42318;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.product-details-cart-btn {
+    width: 100%;
+    padding: 15px;
+    background: #b42318;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-details-cart-btn:hover {
+    background: #8f1c14;
+}
+
+.product-details-cart-btn:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+/* PRODUCT NOT FOUND */
+
+.product-not-found {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.product-not-found button {
+    padding: 12px 25px;
+    background: #b42318;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .product-details-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .product-details-image {
+        height: 350px;
+    }
+
+    .product-details-info h1 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .product-details-page {
+        padding: 25px 4%;
+    }
+
+    .product-details-container {
+        padding: 15px;
+    }
+
+    .product-details-image {
+        height: 280px;
+    }
+
+    .product-details-price strong {
+        font-size: 23px;
+    }
+}
+/* PRODUCT REVIEWS */
+
+.product-reviews-section {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+}
+
+.reviews-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.reviews-heading h2 {
+    font-size: 24px;
+    color: #222;
+}
+
+.reviews-heading span {
+    color: #777;
+    font-size: 14px;
+}
+
+.review-form {
+    padding: 25px;
+    background: #fafafa;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.review-form h3 {
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.review-form label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+}
+
+.review-form input,
+.review-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.review-form input:focus,
+.review-form textarea:focus {
+    border-color: #b42318;
+}
+
+.review-form textarea {
+    resize: vertical;
+}
+
+.review-star-selector {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+
+.review-star-selector button {
+    padding: 2px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.review-star-selector button.active {
+    transform: scale(1.1);
+}
+
+.submit-review-btn {
+    width: fit-content;
+    padding: 12px 25px;
+    background: #b42318;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.submit-review-btn:hover {
+    background: #8f1c14;
+}
+
+.review-message {
+    color: #16803c;
+    font-size: 13px;
+}
+
+.reviews-list {
+    margin-top: 30px;
+}
+
+.no-reviews {
+    color: #777;
+    font-size: 14px;
+    padding: 20px 0;
+}
+
+.review-card {
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.review-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.review-card-header h4 {
+    color: #333;
+    font-size: 15px;
+}
+
+.review-card-header span {
+    color: #999;
+    font-size: 12px;
+}
+
+.review-card-stars {
+    display: flex;
+    gap: 3px;
+    margin-bottom: 10px;
+}
+
+.review-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .product-reviews-section {
+        padding: 18px;
+        margin: 25px auto;
+    }
+
+    .reviews-heading h2 {
+        font-size: 20px;
+    }
+
+    .review-form {
+        padding: 16px;
+    }
+
+    .review-card-header {
+        gap: 10px;
+    }
+}
+/* Product Details Wishlist Button */
+
+.product-details-action-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.product-details-action-buttons .product-details-cart-btn {
+    flex: 1;
+    margin-top: 0;
+}
+
+.product-details-wishlist-btn {
+    padding: 12px 20px;
+    border: 1px solid #b42318;
+    border-radius: 5px;
+    background: white;
+    color: #b42318;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.product-details-wishlist-btn:hover,
+.product-details-wishlist-btn.active {
+    background: #b42318;
+    color: white;
+}

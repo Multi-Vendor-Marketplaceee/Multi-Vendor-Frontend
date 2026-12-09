@@ -1,0 +1,132 @@
+.login-page {
+    min-height: 65vh;
+    background: #fafafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.login-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-icon {
+    width: 55px;
+    height: 55px;
+    background: #fff0f2;
+    color: #c8102e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+}
+
+.login-heading h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.login-heading p {
+    color: #888;
+    font-size: 13px;
+}
+
+.login-input {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 13px;
+    margin-bottom: 18px;
+    color: #888;
+}
+
+.login-input:focus-within {
+    border-color: #c8102e;
+}
+
+.login-input input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.password-toggle {
+    border: none;
+    background: none;
+    color: #888;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.forgot-password {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.forgot-password a {
+    color: #c8102e;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.login-submit {
+    width: 100%;
+    padding: 14px;
+    background: #c8102e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.login-submit:hover {
+    background: #a50d25;
+}
+
+.login-switch {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #777;
+}
+
+.login-switch a {
+    color: #c8102e;
+    font-weight: 700;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.login-message {
+    background: #fff0f2;
+    color: #c8102e;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    .login-container {
+        padding: 28px 20px;
+    }
+}
