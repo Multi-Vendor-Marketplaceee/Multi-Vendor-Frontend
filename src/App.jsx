@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -8,7 +8,7 @@ import PromoBanner from './components/Promobanner';
 import NewArrivals from './components/NewArrivals';
 import Benefits from './components/Benefits';
 import CustomerReviews from './components/Customerreview';
-import Newsletter from './components/NewsLetter';
+import Newsletter from './components/Newsletter';
 import Footer from './components/Footer';
 import Chatbot from './components/Chatbot';
 
@@ -28,6 +28,10 @@ import Orders from './pages/Orders';
 import TrackOrder from './pages/TrackOrder';
 import Accounts from './pages/Accounts';
 
+// Seller & Admin portal (Swatismita)
+import { PortalProvider } from './portal/PortalContext';
+import PortalApp from './portal/PortalApp';
+
 function Home() {
     return (
         <>
@@ -43,10 +47,12 @@ function Home() {
     );
 }
 
-function App() {
+function Shell() {
+    // The portal has its own layout, so hide the buyer Navbar/Footer/Chatbot there
+    const isPortal = useLocation().pathname.startsWith('/portal');
     return (
-        <BrowserRouter>
-            <Navbar />
+        <>
+            {!isPortal && <Navbar />}
 
             <Routes>
                 <Route path="/" element={<Home />} />
@@ -72,11 +78,23 @@ function App() {
                 <Route path="/orders" element={<Orders />} />
                 <Route path="/track-order" element={<TrackOrder />} />
                 <Route path="/accounts" element={<Accounts />} />
+            
+                <Route path="/portal/*" element={<PortalApp />} />
             </Routes>
 
-            <Footer />
-            <Chatbot />
-        </BrowserRouter>
+            {!isPortal && <Footer />}
+            {!isPortal && <Chatbot />}
+        </>
+    );
+}
+
+function App() {
+    return (
+        <PortalProvider>
+            <BrowserRouter>
+                <Shell />
+            </BrowserRouter>
+        </PortalProvider>
     );
 }
 
